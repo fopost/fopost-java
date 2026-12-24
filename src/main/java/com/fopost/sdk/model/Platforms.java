@@ -14,6 +14,7 @@ public final class Platforms {
 
     public static final String TWITTER = "twitter";
     public static final String LINKEDIN = "linkedin";
+    public static final String LINKEDIN_PAGE = "linkedin-page";
     public static final String FACEBOOK = "facebook";
     public static final String INSTAGRAM = "instagram";
     public static final String INSTAGRAM_BUSINESS = "instagram-business";
@@ -48,7 +49,8 @@ public final class Platforms {
     public static final String WHATSAPP = "whatsapp";
 
     public static final List<String> ALL = List.of(
-            TWITTER, LINKEDIN, FACEBOOK, INSTAGRAM, INSTAGRAM_BUSINESS, TELEGRAM, TWITCH, DISCORD,
+            TWITTER, LINKEDIN, LINKEDIN_PAGE, FACEBOOK, INSTAGRAM, INSTAGRAM_BUSINESS, TELEGRAM, TWITCH,
+            DISCORD,
             SLACK, REDDIT, PINTEREST, SNAPCHAT, TUMBLR, DRIBBBLE, MEWE, TIKTOK, YOUTUBE, BLUESKY, THREADS,
             MASTODON, LEMMY, DEVTO, HASHNODE, MEDIUM, SUBSTACK, GOOGLE_BUSINESS, KICK, LISTMONK,
             WORDPRESS, NOSTR, WHOP, SKOOL, WHATSAPP);

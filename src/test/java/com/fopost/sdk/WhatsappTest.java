@@ -13,6 +13,12 @@ import org.junit.jupiter.api.Test;
 class WhatsappTest {
 
     @Test
+    void linkedinPageIsOnThePlatformList() {
+        assertTrue(Platforms.ALL.contains(Platforms.LINKEDIN_PAGE));
+        assertEquals("linkedin-page", Platforms.LINKEDIN_PAGE);
+    }
+
+    @Test
     void whatsappIsOnThePlatformList() {
         assertTrue(Platforms.ALL.contains(Platforms.WHATSAPP));
         assertEquals("whatsapp", Platforms.WHATSAPP);

@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Added
 
+- `Platforms.LINKEDIN_PAGE`.
 - `designs()` (`DesignsResource`) for the create suite: `list`, `create`, `get`, `update`,
   `delete`, `versions`, `restoreVersion`, `duplicate`, `export`, `bulk`, `posts`, `textToSlides`
   and `fromPost`, with `DesignParams` and the `Design`, `DesignVersion`, `DesignSaved`,
